@@ -62,6 +62,11 @@
 - Flask • SQLite • JavaScript • REST API
 - Admin & Member roles | Deployed on Render
 
+### 📰 GlanceNLP – Text Classification with RNN
+> Multi-class text classification system using a Bidirectional LSTM to categorize news articles
+- PyTorch • Matplotlib • Scikit-learn
+- World, Sports, Business, and Tech formats | Flawless 1.00 Macro F1 score
+
 ---
 
 ## 📊 GitHub Stats
